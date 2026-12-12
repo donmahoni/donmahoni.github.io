@@ -179,8 +179,8 @@
     <div class="section-label" data-i18n="label">Değişiklikler</div>
     <ul class="changes">
         <li data-i18n="c1">Ana menüye "Impossible" zorluk seçeneği eklendi</li>
-        <li data-i18n="c2">Granny ve Grandpa hareket hızları artırıldı</li>
-        <li data-i18n="c3">Stun Gun bayıltma süresi 7 saniyeye düşürüldü</li>
+        <li data-i18n="c2">Granny ve Grandpa hareket hızları 11f'ye kadar artırıldı</li>
+        <li data-i18n="c3">Stun Gun ve dikenli dolap bayıltma süresi 7 saniyeye, Shotgun bayılma süresi 15 saniyeye düşürüldü</li>
         <li data-i18n="c4">Ekstra kapı kilitleri ve gıcırdayan zeminler aktif edildi</li>
         <li data-i18n="c5">Özel menü açıklaması ve bayılma süresi yazıları eklendi</li>
     </ul>
@@ -204,8 +204,8 @@
             intro: "Granny Chapter Two PC v1.1 sürümü için Impossible zorluk seviyesi modu",
             label: "Değişiklikler",
             c1: 'Ana menüye "Impossible" zorluk seçeneği eklendi',
-            c2: "Granny ve Grandpa hareket hızları artırıldı",
-            c3: "Stun Gun bayıltma süresi 7 saniyeye düşürüldü",
+            c2: "Granny ve Grandpa hareket hızları 11f'ye kadar artırıldı",
+            c3: "Stun Gun ve dikenli dolap bayıltma süresi 7 saniyeye, Shotgun bayılma süresi 15 saniyeye düşürüldü",
             c4: "Ekstra kapı kilitleri ve gıcırdayan zeminler aktif edildi",
             c5: "Özel menü açıklaması ve bayılma süresi yazıları eklendi",
             dl: "[ İNDİR : Impossiblev1_1.zip ]",
@@ -218,8 +218,8 @@
             intro: "Impossible difficulty level mod for Granny Chapter Two PC v1.1",
             label: "Changelog",
             c1: 'Added "Impossible" difficulty option to the main menu',
-            c2: "Increased Granny and Grandpa movement speeds",
-            c3: "Reduced Stun Gun knockdown duration to 7 seconds",
+            c2: "Increased Granny and Grandpa movement speeds up to 11f",
+            c3: "Reduced Stun Gun and spiked closet knockdown duration to 7 seconds, and Shotgun to 15 seconds",
             c4: "Enabled extra door locks and creaking floors",
             c5: "Added custom menu description and knockdown text graphics",
             dl: "[ DOWNLOAD : Impossiblev1_1.zip ]",
@@ -242,11 +242,6 @@
         document.body.classList.toggle("light", theme === "light");
         document.getElementById("btn-dark").classList.toggle("active", theme === "dark");
         document.getElementById("btn-light").classList.toggle("active", theme === "light");
-    }
-
-    const browserLang = navigator.language || navigator.userLanguage;
-    if (browserLang && !browserLang.toLowerCase().startsWith("tr")) {
-        setLang("en");
     }
 </script>
 
